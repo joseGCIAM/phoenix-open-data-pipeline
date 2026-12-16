@@ -68,7 +68,7 @@ Requires Docker, Python 3.11+, and Node 20+.
 
 ```bash
 git clone https://github.com/joseGCIAM/phoenix-pipeline
-cd dispatch-pipeline
+cd phoenix-pipeline
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements-dev.txt
 docker-compose up -d                                 # PostgreSQL 15
